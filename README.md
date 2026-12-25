@@ -1,6 +1,6 @@
 <!-- Header banner (self-hosted SVG in this repo → bypasses camo issues) -->
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Abhishek Bhardwaj — AI & Data Engineer, Munich"/>
+  <img src="./banner.svg" width="100%" alt="Abhishek Bhardwaj, Applied AI and Data Engineering, Rosenheim"/>
 </div>
 
 <div align="center">
@@ -13,8 +13,8 @@
   <a href="https://www.linkedin.com/in/abhishek-bhardwaj-ai/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <img src="https://img.shields.io/badge/Munich%2C%20DE-000000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Munich"/>
-  <img src="https://komarev.com/ghpvc/?username=ssigmaxx&label=Profile%20views&color=000000&style=for-the-badge" alt="views"/>
+  <img src="https://img.shields.io/badge/Rosenheim%2C%20DE-000000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Rosenheim"/>
+  <img src="https://komarev.com/ghpvc/?username=babe-holdmybeer&label=Profile%20views&color=000000&style=for-the-badge" alt="views"/>
 </p>
 
 <br/>
@@ -23,11 +23,13 @@
 
 Servus, I'm Abhi.
 
-I'm a Data & AI Engineer, but really I'm the person who asks *"why are we doing it this way?"* and then just starts doing it better. I don't like unnecessary complexity — if a pipeline needs three people to understand it, it's too complicated.
+I study Applied Artificial Intelligence at TH Rosenheim and work as a Werkstudent in programming and digitalization at KATHREIN Broadcast. Before that I was a Werkstudent in AI and data engineering at SE Sustainable Exergy.
+
+Mostly I'm the person who asks *"why are we doing it this way?"* and then just starts doing it better. I don't like unnecessary complexity: if a pipeline needs three people to understand it, it's too complicated.
 
 My rule of thumb: **robust enough to keep running, simple enough to still make sense at 2 a.m.**
 
-Technically I'm at home in Python, SQL, Azure, and everything real-time. Domain-wise I care most about **energy and sustainability** — data that actually moves something in the real world.
+Technically I'm at home in Python, SQL, Azure, and everything real-time. Domain-wise I care most about **energy and sustainability**: data that actually moves something in the real world.
 
 > Off-by-one errors are funny. Not missing deadlines is funnier.
 
@@ -86,6 +88,7 @@ Technically I'm at home in Python, SQL, Azure, and everything real-time. Domain-
 **Web & Viz**
 <p>
   <img src="https://img.shields.io/badge/ASP.NET%20Core-000000?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/Angular-000000?style=flat-square&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" />
@@ -101,18 +104,46 @@ Technically I'm at home in Python, SQL, Azure, and everything real-time. Domain-
 <tr>
 <td width="50%" valign="top">
 
-**GatherPulse**
-Full-stack event platform built for the Web Technologies course at TH Rosenheim.
-Stack — ASP.NET Core 10 · .NET Aspire · React 19 · TypeScript · MongoDB · SignalR · JWT · MediatR · Vertical Slice CQRS.
-My part — bookings, threaded comments, use-case design, unit testing.
+**[LifeOS](https://github.com/babe-holdmybeer/LifeOS)**
+
+Personal life-management dashboard: habits, nutrition, sleep, journal and goals in one place, with an AI coach.
+
+**Stack:** Next.js 16 · React 19 · TypeScript · Supabase · Tailwind CSS · Gemini API
+
+**My part:** built solo, including analytics, coach chat, push reminders and offline support.
 
 </td>
 <td width="50%" valign="top">
 
-**LifeOS**
-Personal life-management dashboard — habits, nutrition, sleep, journal, and goals in one place, with an AI coach.
-Stack — Next.js 16 · React 19 · TypeScript · Supabase · Tailwind CSS · Gemini API · Recharts · Web Push.
-Built solo — analytics & heatmaps, AI coach chat, push-notification reminders, offline support.
+**[Readiness Tool](https://github.com/babe-holdmybeer/readiness-score-prototype)**
+
+Web tool that helps companies check how ready they are for four EU rules (EUDR, CSDDD, PPWR, ESPR) and for life cycle assessment. Replaces an Excel workbook.
+
+**Stack:** HTML · CSS · JavaScript, runs fully in the browser
+
+**My part:** developed the prototype as a student researcher in the SEM group at TH Rosenheim.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[GatherPulse](https://github.com/dasourov/Event-Planner)**
+
+Full-stack event platform, a team project for the Web Technologies course at TH Rosenheim.
+
+**Stack:** ASP.NET Core 10 · .NET Aspire · React 19 · TypeScript · MongoDB · SignalR
+
+**My part:** bookings, threaded comments, use-case design, unit testing.
+
+</td>
+<td width="50%" valign="top">
+
+**[LCA Notebooks](https://github.com/babe-holdmybeer/lca-notebooks)**
+
+Life cycle assessment models for bottles, cans, cartons, paving slabs and textiles, documented and reproducible.
+
+**Stack:** Python · Jupyter · Brightway · Activity Browser
 
 </td>
 </tr>
@@ -122,29 +153,16 @@ Built solo — analytics & heatmaps, AI coach chat, push-notification reminders,
 
 ## 🎓 Education
 
-- **Applied Artificial Intelligence** · TH Rosenheim · *2023 – 2026*
+- **Applied Artificial Intelligence** · TH Rosenheim · *2023 – 2027 (expected)*
   Neural nets & deep learning · unsupervised & reinforcement learning · numerical optimization · software engineering · IT security · SAP HANA
 - **Computer Science + Statistics** · LMU Munich · *2022 – 2023*
 - **Feststellungsprüfung (T-course)** · Otto-von-Guericke Univ. Magdeburg · *2020 – 2021*
 
 <br/>
 
-## 📊 GitHub in numbers
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ssigmaxx&show_icons=true&hide_border=false&border_color=e5e7eb&count_private=true&include_all_commits=true&icon_color=111111&title_color=111111&text_color=374151&bg_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ssigmaxx&layout=compact&hide_border=false&border_color=e5e7eb&langs_count=8&title_color=111111&text_color=374151&bg_color=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ssigmaxx&hide_border=false&background=FFFFFF&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=374151&sideNums=111111&dates=6B7280&stroke=E5E7EB" height="170"/>
-</p>
-
-<br/>
-
 ## 🤝 Let's connect
 
-If you're building data infrastructure for the energy transition — or you just want to turn some data chaos into something useful — say hi.
+If you're building data infrastructure for the energy transition, or you just want to turn some data chaos into something useful, say hi.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abhishek-bhardwaj-ai/">
