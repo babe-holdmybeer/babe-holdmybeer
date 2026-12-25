@@ -110,7 +110,7 @@ Personal life-management dashboard: habits, nutrition, sleep, journal and goals 
 
 **Stack:** Next.js 16 · React 19 · TypeScript · Supabase · Tailwind CSS · Gemini API
 
-**My part:** built solo, including analytics, coach chat, push reminders and offline support.
+**My part:** designed and built with Claude Code, including analytics, coach chat, push reminders and Fitbit sync.
 
 </td>
 <td width="50%" valign="top">
